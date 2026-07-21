@@ -20,9 +20,6 @@ app.mount("/static", StaticFiles(directory=os.path.join(Path(__file__).parent,
           "static")), name="static")
 
 
-
-
-
 @app.get("/")
 def root():
     return RedirectResponse(url="/static/index.html")
